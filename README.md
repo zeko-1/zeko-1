@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/zeko-1">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=db61a2&fontSize=54&height=90&width=730&text=Hello!%20this%20is%20Zakia" alt="Hello! this is Zakia" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=db61a2&fontSize=54&height=90&width=730&text=Hello!%20this%20is%20Zakia" alt="Heyy! this is Zek" />
   </a>
 </p>
 
